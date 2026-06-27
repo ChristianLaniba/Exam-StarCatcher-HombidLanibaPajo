@@ -45,7 +45,7 @@ export default class Victory extends Phaser.Scene {
         if (this.finalScore > best) {
             localStorage.setItem('highScore', this.finalScore.toString());
             best = this.finalScore;
-            this.add.text(400, 315, 'NEW BEST SCORE! ⭐', {
+            this.add.text(400, 315, 'NEW BEST SCORE!', {
                 fontSize: '24px',
                 fill: '#FFD700',
                 fontFamily: "'Comic Sans MS', 'Comic Sans', cursive",

@@ -41,7 +41,7 @@ export default class GameOver extends Phaser.Scene {
 
         //new high score message
         if (this.isNewHighScore) {
-            this.add.text(400, 310, 'NEW HIGH SCORE! ⭐', {
+            this.add.text(400, 310, 'NEW HIGH SCORE!', {
                 fontSize: '24px',
                 fill: '#FFD700',
                 fontFamily: "'Comic Sans MS', 'Comic Sans', cursive",
